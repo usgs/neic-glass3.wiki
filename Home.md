@@ -29,7 +29,7 @@ Various external libraries, including SuperEasyJSON, RapidJSON, spdlog, librdkaf
 * [Util](https://github.com/usgs/neic-glass3/wiki/Util)
 
 ## Formats
-GLASS3 supports several input and output formats.  These formats are documented below.  Internally it uses PickJSON, HypoJSON, and SiteJSON for communication between threads.
+GLASS3 supports several input and output formats.  Glass uses the [earthquake-detection-formats](https://github.com/usgs/earthquake-detection-formats) library for formatting (except the legacy formats).
 
 ### Supported input formats:
 * [Pick Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Pick.md)
