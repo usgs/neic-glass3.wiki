@@ -45,8 +45,8 @@ GLASS3 supports several input and output formats.  These formats are documented 
 ## Building
 The steps to get and build Glass using CMake are as follows:
 
-1. Clone Glass.
-2. Open a command window and change directories to Glass
+1. Clone neic-glass3.
+2. Open a command window and change directories to neic-glass3
 3. Make a build directory `mkdir build`
 4. Make a distribution directory `mkdir dist`
 5. Change to the build directory `cd build`
@@ -70,7 +70,7 @@ x64 compilation specifying the appropriate generator `cmake -G <generator> ..`.
 Note that example configuration files are included in the project, including an example station list file. Input  data examples are included in testdata. 
 
 ## Configuring
-See [Glass Configuration](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration)
+See [GLASS 3 Configuration](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration)
 
 ## Backlog
 * [Issues](https://github.com/usgs/neic-glass3/issues)
