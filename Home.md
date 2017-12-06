@@ -1,0 +1,77 @@
+# Welcome to the neic-glass3 wiki!
+
+## Overview
+The third generation GLobal ASSociation algorithm (or GLASS 3) is an earthquake event detection and association algorithm.  This algorithm converts a time series of seismic waveform phase arrival times, back-azimuth estimates,  and correlation detections into a catalog of earthquake detections. Glass nucleates detections via a in-memory graph database, a Bayesian affinity function, and a synthetic annealing function. Once a seismic event is found, Glass2 associates other available data with the seismic event using Bayesian multivariate probability density estimation, affinity statistics, and waveform phase travel-time table lookups. 
+
+## Design
+![Glass Design](https://github.com/usgs/neic-glass3/raw/master/glass3-design.png)
+
+GLASS 3 is designed around the core association and nucleation libraries (glasscore).  All communication with the core libraries is by JSON formatted messages or interfaces.  The input library monitors for input data and converts the data as needed into the json formats. It is the purpose of the process library to monitor the input interface for new data, send data to glasscore, dispatch queries to the station lookup interface, and to pass results to the output interface.  The config library is used to parse the configuration for the other libraries.
+
+The util, logger, and json libraries are support libraries used by the others for various functions, logging, and message formatting.
+ 
+## Application Documentation
+* [Glass-App](https://github.com/usgs/neic-glass3/wiki/GlassApp)
+* [Glass-Broker-App](https://github.com/usgs/neic-glass3/wiki/GlassBrokerApp)
+* [Gen-Travel-Times-App](https://github.com/usgs/neic-glass3/wiki/GenTravelTiemsApp)
+
+## Library Documentation
+
+* [Config](https://github.com/usgs/neic-glass3/wiki/Config)
+* [GlassCore](https://github.com/usgs/neic-glass3/wiki/GlassCore)
+* [Lib](https://github.com/usgs/neic-glass3/wiki/Lib)
+* [Log](https://github.com/usgs/neic-glass3/wiki/Log)
+* [Output](https://github.com/usgs/neic-glass3/wiki/Output)
+* [Parse](https://github.com/usgs/neic-glass3/wiki/Parse)
+* [Process](https://github.com/usgs/neic-glass3/wiki/Process)
+* [Util](https://github.com/usgs/neic-glass3/wiki/Util)
+
+## Formats
+GLASS3 supports several input and output formats.  These formats are documented below.  Internally it uses PickJSON, HypoJSON, and SiteJSON for communication between threads.
+
+### Supported input formats:
+* [Pick Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Pick.md)
+* [Correlation Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Correlation.md)
+* [Station Info Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/StationInfo.md)
+
+### Supported output formats:
+* [Detection Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Detection.md)
+* [Retraction Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Retract.md)
+
+### Legacy testing formats:
+* globalpick - A space delimited seismic arrival time pick format used at the NEIC.
+* ccdata - A space delimited cross-correlation pick/detection format used by a prototype cross-correlation algorithm being developed at the NEIC. 
+
+## Building
+The steps to get and build Glass using CMake are as follows:
+
+1. Clone Glass.
+2. Open a command window and change directories to Glass
+3. Make a build directory `mkdir build`
+4. Make a distribution directory `mkdir dist`
+5. Change to the build directory `cd build`
+6. Run the the appropriate CMake command:<br>
+a. `cmake .. -DCMAKE_INSTALL_PREFIX=../dist -DRAPIDJSON_PATH=../lib/rapidjson -DBUILD_GLASS-APP=0`
+to build just the glass core libraries <br>
+b. `cmake .. -DCMAKE_INSTALL_PREFIX=../dist -DRAPIDJSON_PATH=../lib/rapidjson`
+to build the glass core libraries and glass-app application. <br>
+c. `cmake .. -DCMAKE_INSTALL_PREFIX=../dist -DRAPIDJSON_PATH=../lib/rapidjson -DBUILD_GEN-TRAVELTMES-APP=1`
+to build the glass core libraries, glass-app, and gen-traveltimes-app applications. <br>
+d. `cmake .. -DCMAKE_INSTALL_PREFIX=../dist -DRAPIDJSON_PATH=../lib/rapidjson -DBUILD_GLASS-BROKER-APP=1 -DLIBRDKAFKA_C_LIB=/usr/local/lib/librdkafka.a -DLIBRDKAFKA_CPP_LIB=/usr/local/lib/librdkafka++.a -DLIBRDKAFKA_PATH=/usr/local/include/librdkafka`
+to build the glass core libraries, glass-app, and glass-broker-app applications. <br>**NOTE:** Requires that librdkafa be built and installed.
+7. If you are on a \*nix system, you should now see a Makefile in the current
+directory.  Just type 'make' to build the glass libraries and desired applcations.  
+8. If you are on Windows and have Visual Studio installed, a `Glass.sln` file
+and several `.vcproj` files will be created.  You can then build them using
+Visual Studio.  
+9. Note that for \*nix you must generate seperate build directories for x86 vs
+x64 compilation specifying the appropriate generator `cmake -G <generator> ..`.
+
+Note that example configuration files are included in the project, including an example station list file. Input  data examples are included in testdata. 
+
+## Configuring
+See [Glass Configuration](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration)
+
+## Backlog
+* [Issues](https://github.com/usgs/neic-glass3/issues)
+
