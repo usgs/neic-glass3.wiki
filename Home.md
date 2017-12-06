@@ -6,9 +6,11 @@ The third generation GLobal ASSociation algorithm (or GLASS 3) is an earthquake 
 ## Design
 ![Glass Design](https://github.com/usgs/neic-glass3/raw/master/glass3-design.png)
 
-GLASS 3 is designed around the core association and nucleation libraries (glasscore).  All communication with the core libraries is by JSON formatted messages or interfaces.  The input library monitors for input data and converts the data as needed into the json formats. It is the purpose of the process library to monitor the input interface for new data, send data to glasscore, dispatch queries to the station lookup interface, and to pass results to the output interface.  The config library is used to parse the configuration for the other libraries.
+GLASS 3 is designed around the core association and nucleation libraries (glasscore).  All communication with the core libraries is by JSON formatted messages or interfaces. It is the purpose of the process library to monitor the input interface for new data, send data to glasscore, dispatch queries to the station lookup interface, and to pass results to the output interface.  The config library is used to parse the configuration for the libraries.
 
-The util, logger, and json libraries are support libraries used by the others for various functions, logging, and message formatting.
+The util and logger libraries are support libraries used by the others for various functions, logging, and message formatting.
+
+Various external libraries, including SuperEasyJSON, RapidJSON, spdlog, librdkafka, etc., are stored in the lib directory.
  
 ## Application Documentation
 * [Glass-App](https://github.com/usgs/neic-glass3/wiki/GlassApp)
