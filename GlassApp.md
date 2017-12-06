@@ -25,13 +25,13 @@ An example configuration for glass-app is available in the [glass-app params dir
 	"OutputConfig":"glass_output.d"
 }
 ```
-* LogLevel - Sets the logging level, trace, debug, info, warning, error, criticalerror
-* ConfigDirectory - Path to directory containing the other glass subcomponent configuration files
-* InitializeFile - Configuration file containing the GLASS3 Algorithm configuration
-* StationList - File containing the initial GLASS3 station list
-* GridFiles - One or more files defining detection grids
-* InputConfig - Configuration file containing the input configuration
-* OutputConfig - Configuration file containing the output configuration
+* **LogLevel** - Sets the logging level, trace, debug, info, warning, error, criticalerror
+* **ConfigDirectory** - Path to directory containing the other glass subcomponent configuration files
+* **InitializeFile** - Configuration file containing the GLASS3 Algorithm configuration
+* **StationList** - File containing the initial GLASS3 station list
+* **GridFiles** - One or more files defining detection grids
+* **InputConfig** - Configuration file containing the input configuration
+* **OutputConfig** - Configuration file containing the output configuration
 
 ### Input
 ```json
@@ -48,15 +48,15 @@ An example configuration for glass-app is available in the [glass-app params dir
 	"DefaultAuthor":"glassConverter"
 }
 ```
-* InputDirectory - The directory to read input files from
-* ErrorDirectory - The optional directory to archive erroneous input files to.
-* ArchiveDirectory - The optional directory to archive input files to.
-* Formats - The formats to accept. glass-app currently understands the gpick, jsonpick, jsonhypo, and ccdata (dat) formats
-* QueueMaxSize - The maximum size of the input queue
-* ShutdownWhenNoData - Optional Flag indicating whether to shut down when there is no more input data
-* ShutdownWait - The time in seconds to wait before shutting down due to there being no input data
-* DefaultAgencyID - The default agency identifier to use when converting data to json
-* DefaultAuthor - The default author to use when converting data to json
+* **InputDirectory** - The directory to read input files from
+* **ErrorDirectory** - The optional directory to archive erroneous input files to.
+* **ArchiveDirectory** - The optional directory to archive input files to.
+* **Formats** - The formats to accept. glass-app currently understands the gpick, jsonpick, jsonhypo, and ccdata (dat) formats
+* **QueueMaxSize** - The maximum size of the input queue
+* **ShutdownWhenNoData** - Optional Flag indicating whether to shut down when there is no more input data
+* **ShutdownWait** - The time in seconds to wait before shutting down due to there being no input data
+* **DefaultAgencyID** - The default agency identifier to use when converting data to json
+* **DefaultAuthor** - The default author to use when converting data to json
 
 ### Output
 ```json
@@ -70,12 +70,12 @@ An example configuration for glass-app is available in the [glass-app params dir
 	"OutputAuthor":"glass"
 }
 ```
-* PublicationTimes - The time(s), in seconds since the detections was first found, to publish 
-* OutputDirectory - The directory to write output to
-* OutputFormat - The format to write output in for now, the only format is json
-* TimeStampFileName - Optional flag to define whether to timestamp output file names, defaults to true
-* OutputAgencyID - The agency identifier to use when generating output data
-* OutputAuthor - The author to use when generating output data
+* **PublicationTimes** - The time(s), in seconds since the detections was first found, to publish 
+* **OutputDirectory** - The directory to write output to
+* **OutputFormat** - The format to write output in for now, the only format is json
+* **TimeStampFileName** - Optional flag to define whether to timestamp output file names, defaults to true
+* **OutputAgencyID** - The agency identifier to use when generating output data
+* **OutputAuthor** - The author to use when generating output data
 
 ### GLASS3 Algorithm
 For neic-glass3 algorithmic configuration, see [GLASS 3 Configuration](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration).
