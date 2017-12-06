@@ -1,5 +1,7 @@
 # Welcome to the neic-glass3 wiki!
 
+Please note that this wiki is **Under Construction** and not all pages have yet been completed.
+
 ## Overview
 The third generation GLobal ASSociation algorithm (or GLASS 3) is an earthquake event detection and association algorithm.  This algorithm converts a time series of seismic waveform phase arrival times, back-azimuth estimates,  and correlation detections into a catalog of earthquake detections. Glass nucleates detections via a in-memory graph database, a Bayesian affinity function, and a synthetic annealing function. Once a seismic event is found, Glass2 associates other available data with the seismic event using Bayesian multivariate probability density estimation, affinity statistics, and waveform phase travel-time table lookups. 
 
