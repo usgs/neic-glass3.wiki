@@ -38,7 +38,6 @@
 {
 	"Cmd": "Global",
 	"Name": "Global",
-
 	"Thresh": 0.5,
 	"Nucleate": 6,
 	"Detect": 24,
