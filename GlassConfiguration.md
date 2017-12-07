@@ -82,8 +82,8 @@
 * **WebBackgroundUpdate** - A flag indicating whether to process station updates to grids on a background thread.
  
 ## Nucleation Parameters
-* **Thresh** - The default viability threshold needed to exceed for a nucleation to be successful. This value can be overridden in a detection grid (Web) if provided as part of a specific grid setup.
-* **Nucleate** - The default number of data that need to be gathered to trigger the nucleation of an event. This value can be overridden in a detection grid (Web) if provided as part of a specific grid setup.
+* **Thresh** - The default viability threshold needed to exceed for a nucleation to be successful. This value can be overridden in a detection grid (Web) if provided as part of a specific [grid configuration](https://github.com/usgs/neic-glass3/wiki/GridConfiguration).
+* **Nucleate** - The default number of data that need to be gathered to trigger the nucleation of an event. This value can be overridden in a detection grid (Web) if provided as part of a specific [grid configuration](https://github.com/usgs/neic-glass3/wiki/GridConfiguration).
 * **sdAssociate** - The standard deviation cutoff used for associating a pick with a hypocenter.
 * **expAffinity** - The exponential factor used when calculating the affinity of a pick with a hypocenter.
 * **avgDelta** - The average station distance in degrees.  Used as the defining value for a taper compensate for station density.
@@ -101,3 +101,7 @@
 ## Nucleation Phase
 
 ## Association Phases
+
+## Grid Configuration
+
+See [Grid Configuration](https://github.com/usgs/neic-glass3/wiki/GridConfiguration).
