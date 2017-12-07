@@ -1,7 +1,7 @@
 # GLASS3 Algorithm Configuration
 
 ## Example
-
+An example `glass_init.d` configuration file:
 ```json
 {
   "Cmd": "Initialize",
@@ -71,6 +71,8 @@
 }
 ```
 ## General Configuration
+These configuration parameters define overall glasscore variables.
+
 * **HypoMax** - The maximum size of the detection hypocenter list. Once the maximum size is reached, glass will start expiring the oldest detections from this list as new detections are made.
 * **PickMax** - The maximum size of the input pick list. Once the maximum size is reached, glass will start expiring the oldest picks from this list as new picks are received.
 * **SitePickMax** - The maximum size of the per site pick list. This value is used for computational performance tuning.
@@ -82,6 +84,7 @@
 * **WebBackgroundUpdate** - A flag indicating whether to process station updates to grids on a background thread.
  
 ## Nucleation Parameters
+These configuration parameters define and control glasscore nucleation and association.
 * **Thresh** - The default viability threshold needed to exceed for a nucleation to be successful. This value can be overridden in a detection grid (Web) if provided as part of a specific [grid configuration](https://github.com/usgs/neic-glass3/wiki/GridConfiguration).
 * **Nucleate** - The default number of data that need to be gathered to trigger the nucleation of an event. This value can be overridden in a detection grid (Web) if provided as part of a specific [grid configuration](https://github.com/usgs/neic-glass3/wiki/GridConfiguration).
 * **sdAssociate** - The standard deviation cutoff used for associating a pick with a hypocenter.
@@ -98,10 +101,17 @@
 * **ReportThresh** The viability threshold needed to exceed to report a hypocenter.
 * **ReportCut** The default number of data that need to be associated to report a hypocenter.
 
-## Nucleation Phase
+## DefaultNucleationPhase
+This parameter defines the default nucleation phase for glass. This value can be overridden in a detection grid (Web) if provided as part of a specific [grid configuration].
+* **PhaseName** - The name of the default nucleation phase
+* **TravFile** - The path to the travel-time lookup file for the default nucleation phase.
 
 ## Association Phases
-
+A list of phases to use for association.
+* **PhaseName** - The name of the association phase
+* **Assoc** - The association range [Minimum, Maximum] for this phase.  Mutually exclusive with **Range**
+* **Range** - The association taper [Start, RampUpEnd, RampDownStart, End] for this association phase.  Mutually exclusive with **Assoc**
+* **TravFile** - The path to the travel-time lookup file for the association phase.
 ## Grid Configuration
 
 See [Grid Configuration](https://github.com/usgs/neic-glass3/wiki/GridConfiguration).
