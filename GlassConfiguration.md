@@ -1,6 +1,6 @@
 # GLASS3 Algorithm Configuration
 
-
+## Example
 
 ```json
 {
@@ -32,7 +32,6 @@
       "ReportThresh": 0.5,
       "ReportCut":5
   },
-  "OutputFormat":"Event",
   "DefaultNucleationPhase": {
       "PhaseName": "P",
       "TravFile": "./P.trv"
@@ -70,9 +69,36 @@
       }
   ]
 }
+
+## General Configuration
 ```
 * **HypoMax** - The maximum size of the detection hypocenter list. Once the maximum size is reached, glass will start expiring the oldest detections from this list as new detections are made.
 * **PickMax** - The maximum size of the input pick list. Once the maximum size is reached, glass will start expiring the oldest picks from this list as new picks are received.
 * **SitePickMax** - The maximum size of the per site pick list. This value is used for computational performance tuning.
 * **CorrelationMax** - The maximum size of the input correlation list. Once the maximum size is reached, glass will start expiring the oldest correlations from this list as new correlations are received.
 * **Track** - A mostly depreciated flag controlling whether tracking debug statements are logged. 
+* **PickDuplicateWindow** - The time window (+/-) within which to consider a pick a duplicate of an existing pick from the same station.
+* **NumNucleationThreads** - The number of nucleation/detection threads to run in glass.
+* **NumHypoThreads** - The number of hypocenter location threads to run in glass.  In general this value should be equal to **NumNucleationThreads**.
+* **WebBackgroundUpdate** - A flag indicating whether to process station updates to grids on a background thread.
+ 
+## Nucleation Parameters
+* **Thresh** - The default viability threshold needed to exceed for a nucleation to be successful. This value can be overridden in a detection grid (Web) if provided as part of a specific grid setup.
+* **Nucleate** - The default number of data that need to be gathered to trigger the nucleation of an event. This value can be overridden in a detection grid (Web) if provided as part of a specific grid setup.
+* **sdAssociate** - The standard deviation cutoff used for associating a pick with a hypocenter.
+* **expAffinity** - The exponential factor used when calculating the affinity of a pick with a hypocenter.
+* **avgDelta** - The average station distance in degrees.  Used as the defining value for a taper compensate for station density.
+* **avgSigma** - The exponent of the gaussian weighting kernel in degrees.  It is used to compensate for station density.
+* **dCutFactor** - The distance factor used in calculating a hypocenter's association distance cutoff.
+* **dCutPercentage** - The percentage used to calculate a hypocenter's association distance cutoff.
+* **dCutMin** - The hypocenter's minimum association distance cutoff.
+* **iCycleLimit** - The maximum number of processing cycles a hypocenter can run without having new data associated.
+* **CorrelationTimeWindow** - The time window (+/-) used to check for duplicate correlations and to associate a correlation with an existing hypocenter.
+* **CorrelationDistanceWindow** - The distance window (+/-) used to check for duplicate correlations and to associate a correlation with an existing hypocenter.
+* **CorrelationCancelAge** - The minimum age of a correlations before allowing a hypocenter to cancel.
+* **ReportThresh** The viability threshold needed to exceed to report a hypocenter.
+* **ReportCut** The default number of data that need to be associated to report a hypocenter.
+
+## Nucleation Phase
+
+## Association Phases
