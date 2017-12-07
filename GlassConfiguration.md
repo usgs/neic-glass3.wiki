@@ -69,9 +69,8 @@
       }
   ]
 }
-
-## General Configuration
 ```
+## General Configuration
 * **HypoMax** - The maximum size of the detection hypocenter list. Once the maximum size is reached, glass will start expiring the oldest detections from this list as new detections are made.
 * **PickMax** - The maximum size of the input pick list. Once the maximum size is reached, glass will start expiring the oldest picks from this list as new picks are received.
 * **SitePickMax** - The maximum size of the per site pick list. This value is used for computational performance tuning.
