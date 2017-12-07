@@ -8,8 +8,8 @@
 	"Cmd": "Grid",
 	"Name": "Oklahoma",
 	"Thresh": 0.5,
-	"Detect": 10,
 	"Nucleate": 6,
+	"Detect": 10,
 	"NucleationPhases":{
 	    "Phase1": {
       		"PhaseName": "P",
@@ -30,6 +30,12 @@
 }
 ```
 ### Parameters
+* **Name** - The name of this detection grid
+* **Thresh** - The viability threshold needed to exceed for a nucleation in this grid to be successful.  Overrides the default **Thresh** in [Nucleation Parameters](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration#nucleation-parameters)
+* **Nucleate** - The default number of data that need to be gathered for a nucleation in this grid to be successful.  Overrides the default **Nucleate** in [Nucleation Parameters](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration#nucleation-parameters)
+* **Detect** - The number of closest stations to each detection node to use in this grid.
+
+
 
 ## Global Grid
 
