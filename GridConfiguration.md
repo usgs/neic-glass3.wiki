@@ -1,7 +1,7 @@
 # GLASS 3 Detection Grid configuration
 
 ## General Paramters
-These configuration parameters are common to all GLASS 3 Detection grids
+These configuration parameters are common to all GLASS 3 Detection grids.
 
 * **Name** - The name of this detection grid
 * **Thresh** - The viability threshold needed to exceed for a nucleation in a grid to be successful.  Overrides the default **Thresh** in [Nucleation Parameters](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration#nucleation-parameters)
@@ -14,12 +14,13 @@ These configuration parameters are common to all GLASS 3 Detection grids
 	* **Phase2** - The optional secondary nucleation phase for a grid
 		* **PhaseName** - The name of the secondary nucleation phase
 		* **TravFile** - The path to the travel-time lookup file for the secondary nucleation phase.
+* **Nets** - A list of network codes to filter the stations available to a grid.
 * **Z** - The list of depth layers for a grid
 * **Resolution** - The inter-node resolution (or spacing) for a grid.
-* **SaveGrid** - A flag indicating whether to save the grid nodes to a file for evaluation.
+* **SaveGrid** - A flag indicating whether to save the grid node locations to a file for evaluation.
 
 ## Regional / Local Grid
-
+This is a detection grid designed to cover some regional or local area of interest, with the provided depth layers. 
 ### Example:
 ```json
 {
@@ -38,6 +39,7 @@ These configuration parameters are common to all GLASS 3 Detection grids
       		"TravFile": "./S.trv"
   		}
 	},
+	"Nets": ["OK", "US", "N4"],
 	"Lat": 36.0,
 	"Lon": -97.5,
 	"Z": [ 10.0 ],
@@ -49,11 +51,13 @@ These configuration parameters are common to all GLASS 3 Detection grids
 ```
 ### Parameters
 These parameters are specific to Regional / Local Grids.
-
-
+* **Lat** - The latitude of the center point of this detection grid
+* **Lon** - The longitude of the center point of this detection grid
+* **Rows** - The number of rows (height) of this detection grid in nodes.
+* **Cols** - The number of columns (width) of this detection grid in nodes. 
 
 ## Global Grid
-
+This is a detection grid that is designed to cover the globe with equally spaced detection nodes at the provided depth layers.
 ### Example
 ```json
 {
@@ -75,11 +79,9 @@ These parameters are specific to Regional / Local Grids.
 			"TravFile": "./params/S.trv"
 		}
 	},
+	"Nets": ["IU", "US", "II", "CU", "G", "GE", "IM", "IC", "GT", "C", "AU", "MX", "AT"],
 	"Z": [10.0, 30.0, 50.0, 100.0, 200.0, 300.0, 400.0, 500.0, 600.0, 750.0],
 	"Resolution": 100.0,
 	"SaveGrid":false	
 }
 ```
-
-### Parameters
-These parameters are specific to Global Grids
