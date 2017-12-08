@@ -1,4 +1,5 @@
 # GLASS 3 Detection Grid configuration
+GLASS 3 uses detection grids (or webs) of nodes to nucleate detections. In general, there are two types of grids, Regional/Local grids, and Global grids.
 
 ## General Paramters
 These configuration parameters are common to all GLASS 3 Detection grids.
