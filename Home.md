@@ -21,17 +21,46 @@ Various external libraries, including SuperEasyJSON, RapidJSON, spdlog, librdkaf
 
 ## Library Documentation
 
-* [Config](https://github.com/usgs/neic-glass3/wiki/Config)
-* [GlassCore](https://github.com/usgs/neic-glass3/wiki/GlassCore)
-* [Lib](https://github.com/usgs/neic-glass3/wiki/Lib)
-* [Log](https://github.com/usgs/neic-glass3/wiki/Log)
-* [Output](https://github.com/usgs/neic-glass3/wiki/Output)
-* [Parse](https://github.com/usgs/neic-glass3/wiki/Parse)
-* [Process](https://github.com/usgs/neic-glass3/wiki/Process)
-* [Util](https://github.com/usgs/neic-glass3/wiki/Util)
+* [Config](https://usgs.github.io/neic-glass3/config/html/)
+* [GlassCore](https://usgs.github.io/neic-glass3/glasscore/html/)
+* [Log](https://usgs.github.io/neic-glass3/log/html/)
+* [Output](https://usgs.github.io/neic-glass3/output/html/)
+* [Parse](https://usgs.github.io/neic-glass3/parse/html/)
+* [Process](https://usgs.github.io/neic-glass3/process/html/)
+* [Util](https://usgs.github.io/neic-glass3/util/html/)
+
+## External Libraries
+* GLASS 3 utilizes [rapidjson](https://github.com/miloyip/rapidjson)
+to format, parse, and write JSON.  A copy of rapidjson is included in
+this project.
+* The glass core library utilizes [SuperEasyJSON](https://sourceforge.net/projects/supereasyjson/)
+to format, parse, and write JSON.  A copy of SuperEasyJSON is included in
+this project.
+* GLASS 3 uses uuid on linux for unique identifiers, this package may need to be
+installed via the `sudo yum install libuuid libuuid-devel` command.
+* Glass uses the [earthquake-detection-formats](https://github.com/usgs/earthquake-detection-formats)
+library for input and output formatting. A copy of earthquake-detection-formats is
+downloaded as part of the build.
+* Glass optionally uses the [hazdev-broker](https://github.com/usgs/hazdev-broker)
+library for input and output processing. A copy of hazdev-broker is
+downloaded as part of the build.
+* Glass optionally uses the [librdkafka](https://github.com/edenhill/librdkafka)
+library for input and output processing. A copy of librdkafka is included in
+this project.
+* GLASS 3 optionally uses [doxygen](http://www.stack.nl/~dimitri/doxygen/) for
+documentation generation.  A copy of doxygen is optionally downloaded as part of
+the build.
+* GLASS 3 optionally uses [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
+to check coding style. A copy of cpplint is included in this project.
+* GLASS 3 optionally uses [cppcheck](http://cppcheck.sourceforge.net/)
+for static code analysis.
+* GLASS 3 optionally uses [googletest](https://github.com/google/googletest) for
+unit testing.  A copy of googletest is optionally downloaded as part of the
+build.
+* GLASS 3 optionally uses lcov/gcov for code coverage analysis.
 
 ## Formats
-GLASS3 supports several input and output formats.  Glass uses the [earthquake-detection-formats](https://github.com/usgs/earthquake-detection-formats) library for formatting (except the legacy formats).
+GLASS 3 supports several input and output formats.  Glass uses the [earthquake-detection-formats](https://github.com/usgs/earthquake-detection-formats) library for formatting (except the legacy formats).
 
 ### Supported input formats:
 * [Pick Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Pick.md)
