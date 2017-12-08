@@ -73,8 +73,8 @@ x64 compilation specifying the appropriate generator `cmake -G <generator> ..`.
 
 Note that example configuration files are included in the project, including an example station list file. Input  data examples are included in testdata. 
 
-## Configuring
-See [GLASS 3 Configuration](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration)
+## Configuration
+See [GLASS 3 Configuration](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration) and [Grid Configuration](https://github.com/usgs/neic-glass3/wiki/GridConfiguration) for help in configuring GLASS 3.
 
 ## Backlog
 * [Issues](https://github.com/usgs/neic-glass3/issues)
