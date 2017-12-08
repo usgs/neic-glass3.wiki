@@ -17,7 +17,7 @@ Various external libraries, including SuperEasyJSON, RapidJSON, spdlog, librdkaf
 ## Application Documentation
 * [Glass-App](https://github.com/usgs/neic-glass3/wiki/GlassApp)
 * [Glass-Broker-App](https://github.com/usgs/neic-glass3/wiki/GlassBrokerApp)
-* [Gen-Travel-Times-App](https://github.com/usgs/neic-glass3/wiki/GenTravelTiemsApp)
+* [Gen-Travel-Times-App](https://github.com/usgs/neic-glass3/wiki/GenTravelTimesApp)
 
 ## Library Documentation
 
