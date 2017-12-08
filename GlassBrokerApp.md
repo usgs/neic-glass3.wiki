@@ -12,4 +12,4 @@ An example configuration for glass-broker-app is available in the [glass-broker-
 
 ## Running
 
-To run glass-broker-app, use the following command: `glass-broker-app <configfile> [noconsole]` where `<configfile>` is the required path the the glass.d configuration file and `[noconsole]` is an optional command that when present suppresses all console messages from glass-app .
+To run glass-broker-app, use the following command: `glass-broker-app <configfile> [noconsole]` where `<configfile>` is the required path the the glass.d configuration file and `[noconsole]` is an optional command that when present suppresses all console messages from glass-broker-app.
