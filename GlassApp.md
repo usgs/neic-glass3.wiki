@@ -78,7 +78,7 @@ An example configuration for glass-app is available in the [glass-app params dir
 * **OutputAuthor** - The author to use when generating output data
 
 ### GLASS3 Algorithm
-For neic-glass3 algorithmic configuration, see [GLASS 3 Configuration](https://github.com/usgs/neic-glass3/wiki/GlassConfiguration).
+For neic-glass3 algorithmic configuration, see [GLASS 3 Configuration](https://github.com/usgs/neic-glass3/blob/master/doc/GlassConfiguration.md).
 
 ## Running
 
