@@ -10,6 +10,9 @@ To build glass-broker-app, set the BUILD_GLASS-BROKER-APP option to true (1) in 
 
 An example configuration for glass-broker-app is available in the [glass-broker-app params directory](https://github.com/usgs/neic-glass3/tree/master/glass-broker-app/params) 
 
+### GLASS3 Algorithm
+For neic-glass3 algorithmic configuration, see [GLASS 3 Configuration](https://github.com/usgs/neic-glass3/blob/master/doc/GlassConfiguration.md).
+
 ## Running
 
 To run glass-broker-app, use the following command: `glass-broker-app <configfile> [noconsole]` where `<configfile>` is the required path the the glass.d configuration file and `[noconsole]` is an optional command that when present suppresses all console messages from glass-broker-app.
