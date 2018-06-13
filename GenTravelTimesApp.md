@@ -12,4 +12,4 @@ An example configuration for gen-travel-times-app is available in the [gen-trave
 
 ## Running
 
-To run gen-travel-times-app, use the following command: `gen-travel-times-app <configfile> [logname]` where `<configfile>` is the required path the the gen-travel-times.d configuration fileand `[logname]` is an optional command that when present specifies the log file name.
+To run gen-travel-times-app, use the following command: `gen-travel-times-app <configfile> [logname]` where `<configfile>` is the required path the the gen-travel-times.d configuration fileand `[logname]` is an optional command that when present specifies the log file name and enables logging.
