@@ -105,4 +105,4 @@ For neic-glass3 algorithmic configuration, see [GLASS 3 Configuration](https://g
 
 ## Running
 
-To run glass-broker-app, use the following command: `glass-broker-app <configfile> [noconsole]` where `<configfile>` is the required path the the glass.d configuration file and `[noconsole]` is an optional command that when present suppresses all console messages from glass-broker-app.
+To run glass-broker-app, use the following command: `glass-broker-app <configfile> [logname] [noconsole]` where `<configfile>` is the required path the the glass.d configuration file, `[logname]` is an optional command used to  to define the log file name (if more than one glass-broker-app is running on a system), and `[noconsole]` is an optional command that when present suppresses all console messages from glass-broker-app.
