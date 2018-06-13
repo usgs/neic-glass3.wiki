@@ -1,6 +1,6 @@
 # Glass-App
 
-Glass-app is an implementation of the neic-glass3 libraries that reads input from a file system directory, and writes output to a file system directory, with a static stationlist and configuration. 
+Glass-App is an implementation of the neic-glass3 libraries that reads input from a file system directory, and writes output to a file system directory, with a static stationlist and configuration. 
 
 ## Building
 
