@@ -3,12 +3,12 @@
 Please note that this wiki is **Under Construction** and not all pages have been completed yet.
 
 ## Overview
-The third generation GLobal ASSociation algorithm (or GLASS 3) is an earthquake event detection and association algorithm.  This algorithm converts a time series of seismic waveform phase arrival times, back-azimuth estimates,  and correlation detections into a catalog of earthquake detections. Glass nucleates detections via a in-memory graph database, a Bayesian affinity function, and a synthetic annealing function. Once a seismic event is found, Glass2 associates other available data with the seismic event using Bayesian multivariate probability density estimation, affinity statistics, and waveform phase travel-time table lookups. 
+The third generation GLobal ASSociation algorithm (or GLASS3) is an earthquake event detection and association algorithm.  This algorithm converts a time series of seismic waveform phase arrival times, back-azimuth estimates,  and correlation detections into a catalog of earthquake detections. GLASS3 nucleates detections via a in-memory graph database, a Bayesian affinity function, and a synthetic annealing function. Once a seismic event is found, GLASS3 associates other available data with the seismic event using Bayesian multivariate probability density estimation, affinity statistics, and waveform phase travel-time table lookups. 
 
 ## Design
 ![Glass Design](https://github.com/usgs/neic-glass3/raw/master/glass3-design.png)
 
-GLASS 3 is designed around the core association and nucleation libraries (glasscore).  All communication with the core libraries is by JSON formatted messages or interfaces. It is the purpose of the process library to monitor the input interface for new data, send data to glasscore, dispatch queries to the station lookup interface, and to pass results to the output interface.  The config library is used to parse the configuration for the libraries.
+GLASS3 is designed around the core association and nucleation libraries (glasscore).  All communication with the core libraries is by JSON formatted messages or interfaces. It is the purpose of the process library to monitor the input interface for new data, send data to glasscore, dispatch queries to the station lookup interface, and to pass results to the output interface.  The config library is used to parse the configuration for the libraries.
 
 The util and logger libraries are support libraries used by the others for various functions, logging, and message formatting.
 
@@ -30,37 +30,37 @@ Various external libraries, including SuperEasyJSON, RapidJSON, spdlog, librdkaf
 * [Util](https://usgs.github.io/neic-glass3/util/html/namespaceutil.html)
 
 ## External Libraries
-* GLASS 3 utilizes [rapidjson](https://github.com/miloyip/rapidjson)
+* GLASS3 utilizes [rapidjson](https://github.com/miloyip/rapidjson)
 to format, parse, and write JSON.  A copy of rapidjson is included in
 this project.
 * The glass core library utilizes [SuperEasyJSON](https://sourceforge.net/projects/supereasyjson/)
 to format, parse, and write JSON.  A copy of SuperEasyJSON is included in
 this project.
-* GLASS 3 uses uuid on linux for unique identifiers, this package may need to be
+* GLASS3 uses uuid on linux for unique identifiers, this package may need to be
 installed via the `sudo yum install libuuid libuuid-devel` command.
-* Glass uses the [earthquake-detection-formats](https://github.com/usgs/earthquake-detection-formats)
+* GLASS3 uses the [earthquake-detection-formats](https://github.com/usgs/earthquake-detection-formats)
 library for input and output formatting. A copy of earthquake-detection-formats is
 downloaded as part of the build.
-* Glass optionally uses the [hazdev-broker](https://github.com/usgs/hazdev-broker)
+* GLASS3 optionally uses the [hazdev-broker](https://github.com/usgs/hazdev-broker)
 library for input and output processing. A copy of hazdev-broker is
 downloaded as part of the build.
-* Glass optionally uses the [librdkafka](https://github.com/edenhill/librdkafka)
+* GLASS3 optionally uses the [librdkafka](https://github.com/edenhill/librdkafka)
 library for input and output processing. A copy of librdkafka is included in
 this project.
-* GLASS 3 optionally uses [doxygen](http://www.stack.nl/~dimitri/doxygen/) for
+* GLASS3 optionally uses [doxygen](http://www.stack.nl/~dimitri/doxygen/) for
 documentation generation.  A copy of doxygen is optionally downloaded as part of
 the build.
-* GLASS 3 optionally uses [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
+* GLASS3 optionally uses [cpplint](https://github.com/google/styleguide/tree/gh-pages/cpplint)
 to check coding style. A copy of cpplint is included in this project.
-* GLASS 3 optionally uses [cppcheck](http://cppcheck.sourceforge.net/)
+* GLASS3 optionally uses [cppcheck](http://cppcheck.sourceforge.net/)
 for static code analysis.
-* GLASS 3 optionally uses [googletest](https://github.com/google/googletest) for
+* GLASS3 optionally uses [googletest](https://github.com/google/googletest) for
 unit testing.  A copy of googletest is optionally downloaded as part of the
 build.
-* GLASS 3 optionally uses lcov/gcov for code coverage analysis.
+* GLASS3 optionally uses lcov/gcov for code coverage analysis.
 
 ## Formats
-GLASS 3 supports several input and output formats.  Glass uses the [earthquake-detection-formats](https://github.com/usgs/earthquake-detection-formats) library for formatting (except the legacy formats).
+GLASS3 supports several input and output formats.  Glass uses the [earthquake-detection-formats](https://github.com/usgs/earthquake-detection-formats) library for formatting (except the legacy formats).
 
 ### Supported input formats:
 * [Pick Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Pick.md)
@@ -77,7 +77,7 @@ GLASS 3 supports several input and output formats.  Glass uses the [earthquake-d
 * ccdata - A space delimited cross-correlation pick/detection format used by a prototype cross-correlation algorithm being developed at the NEIC. 
 
 ## Building
-The steps to get and build Glass using CMake are as follows:
+The steps to get and build GLASS3 using CMake are as follows:
 
 1. Clone neic-glass3.
 2. Open a command window and change directories to neic-glass3
@@ -104,7 +104,7 @@ x64 compilation specifying the appropriate generator `cmake -G <generator> ..`.
 Note that example configuration files are included in the project, including an example station list file. Input  data examples are included in testdata. 
 
 ## Configuration
-See [GLASS 3 Configuration](https://github.com/usgs/neic-glass3/blob/master/doc/GlassConfiguration.md) for help in configuring GLASS 3.
+See [GLASS3 Configuration](https://github.com/usgs/neic-glass3/blob/master/doc/GlassConfiguration.md) for help in configuring GLASS3.
 
 ## Backlog
 * [Issues](https://github.com/usgs/neic-glass3/issues)
