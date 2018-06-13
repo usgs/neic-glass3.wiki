@@ -4,7 +4,7 @@ Glass-app is an implementation of the neic-glass3 libraries that reads it's inpu
 
 ## Building
 
-To build glass-app, set the BUILD_GLASS-APP option to true (1) in the cmake command or GUI.
+To build glass-app, set the `BUILD_GLASS-APP` option equal to true (1) in the cmake command or GUI.
 
 ## Configuration
 
