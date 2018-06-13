@@ -70,6 +70,7 @@ GLASS 3 supports several input and output formats.  Glass uses the [earthquake-d
 ### Supported output formats:
 * [Detection Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Detection.md)
 * [Retraction Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Retract.md)
+* [Station Info Request Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/StationInfoRequest.md)
 
 ### Legacy testing formats:
 * globalpick - A space delimited seismic arrival time pick format used at the NEIC.
