@@ -1,6 +1,6 @@
 # Glass-Broker-App
 
-Glass-broker-app is an implementation of the neic-glass3 libraries that reads input and configuration updates from  [HazDev Broker](https://github.com/usgs/hazdev-broker) topics, and writes output to a HazDev Broker topic. 
+Glass-Broker-App is an implementation of the neic-glass3 libraries that reads input, station, and configuration updates from [HazDev Broker](https://github.com/usgs/hazdev-broker) topics, and writes output and station information requests to HazDev Broker topics. 
 
 ## Building
 
