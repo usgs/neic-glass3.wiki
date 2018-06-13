@@ -4,7 +4,7 @@ Glass-broker-app is an implementation of the neic-glass3 libraries that reads in
 
 ## Building
 
-To build glass-broker-app, set the BUILD_GLASS-BROKER-APP option to true (1) in the cmake command or GUI.
+To build glass-broker-app, set the `BUILD_GLASS-BROKER-APP` option equal to true (1) in the cmake command or GUI.
 
 ## Configuration
 
