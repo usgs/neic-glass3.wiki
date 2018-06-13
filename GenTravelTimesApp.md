@@ -4,7 +4,7 @@ Gen-travel-times-app is an application that uses the glasscore traveltime librar
 
 ## Building
 
-To build gen-travel-times-app, set the BUILD_GEN-TRAVELTMES-APP option to true (1) in the cmake command or GUI.
+To build gen-travel-times-app, set the `BUILD_GEN-TRAVELTMES-APP` option equal to true (1) in the cmake command or GUI.
 
 ## Configuration
 
