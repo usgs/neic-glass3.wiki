@@ -1,6 +1,6 @@
 # Gen-Travel-Times-App
 
-Gen-travel-times-app is an application that uses the glasscore traveltime libraries to generate traveltime lookup files (.trv) used by glass from a model file.  Please note that this application is currently not optimized, and is **extremely** slow.
+Gen-travel-times-app is an application that uses the glasscore traveltime libraries to generate the traveltime lookup files (.trv) used by GLASS3 from a model file.  Please note that this application is currently not optimized, and is **extremely** slow.
 
 ## Building
 
