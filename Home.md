@@ -25,7 +25,7 @@ Various external libraries, including SuperEasyJSON, RapidJSON, spdlog, librdkaf
 * [GlassCore](https://usgs.github.io/neic-glass3/glasscore/html/annotated.html)
 * [Log](https://usgs.github.io/neic-glass3/log/html/namespacelogger.html)
 * [Output](https://usgs.github.io/neic-glass3/output/html/namespaceglass.html)
-* [Parse](https://usgs.github.io/neic-glass3/parse/html/annotated.html)
+* [Parse](https://usgs.github.io/neic-glass3/parse/html/namespaceparse.html)
 * [Process](https://usgs.github.io/neic-glass3/process/html/namespaceglass.html)
 * [Util](https://usgs.github.io/neic-glass3/util/html/namespaceutil.html)
 
