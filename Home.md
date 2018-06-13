@@ -21,13 +21,13 @@ Various external libraries, including SuperEasyJSON, RapidJSON, spdlog, librdkaf
 
 ## DOxygen Library Documentation
 
-* [Config](https://usgs.github.io/neic-glass3/config/html/)
-* [GlassCore](https://usgs.github.io/neic-glass3/glasscore/html/)
-* [Log](https://usgs.github.io/neic-glass3/log/html/)
-* [Output](https://usgs.github.io/neic-glass3/output/html/)
-* [Parse](https://usgs.github.io/neic-glass3/parse/html/)
-* [Process](https://usgs.github.io/neic-glass3/process/html/)
-* [Util](https://usgs.github.io/neic-glass3/util/html/)
+* [Config](https://usgs.github.io/neic-glass3/config/html/annotated.html)
+* [GlassCore](https://usgs.github.io/neic-glass3/glasscore/html/annotated.html)
+* [Log](https://usgs.github.io/neic-glass3/log/html/annotated.html)
+* [Output](https://usgs.github.io/neic-glass3/output/html/annotated.html)
+* [Parse](https://usgs.github.io/neic-glass3/parse/html/annotated.html)
+* [Process](https://usgs.github.io/neic-glass3/process/html/annotated.html)
+* [Util](https://usgs.github.io/neic-glass3/util/html/annotated.html)
 
 ## External Libraries
 * GLASS 3 utilizes [rapidjson](https://github.com/miloyip/rapidjson)
