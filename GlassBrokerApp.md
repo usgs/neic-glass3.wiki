@@ -36,7 +36,7 @@ An example configuration for glass-broker-app is available in the [glass-broker-
 ### Input
 ```json
 {
-	"Configuration":"glass-broker-app-input",
+	"Configuration":"GlassInput",
 	"HazdevBrokerConfig": {
 		"Type":"ConsumerConfig",
 		"Properties":{
@@ -69,8 +69,7 @@ An example configuration for glass-broker-app is available in the [glass-broker-
 ### Output
 ```json
 {
-	"Configuration":"glass-broker-app-output",
-	"Cmd":"GlassOutput",
+	"Configuration":"GlassOutput",
 	"PublishOnExpiration":false,
 	"PublicationTimes":[20,180],
 	"HazdevBrokerConfig": {
