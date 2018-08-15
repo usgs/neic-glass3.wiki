@@ -64,6 +64,7 @@ GLASS3 supports several input and output formats.  Glass uses the [earthquake-de
 ### Supported input formats:
 * [Pick Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Pick.md)
 * [Correlation Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Correlation.md)
+* [Detection Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Detection.md)
 * [Station Info Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/StationInfo.md)
 * [Station Info List Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/StationInfoList.md)
 
