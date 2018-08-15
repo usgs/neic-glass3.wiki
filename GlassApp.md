@@ -72,7 +72,7 @@ An example configuration for glass-app is available in the [glass-app params dir
 }
 ```
 * **PublicationTimes** - The time(s), in seconds since the detections was first found, to publish 
-* **PublishOnExpiration** - Flag indicating whether to do a final publication when glass is finished with the event
+* **PublishOnExpiration** - Flag indicating whether to always publish a final version of a detection when it expires out of glass 
 * **OutputDirectory** - The directory to write output to
 * **OutputFormat** - The format to write output in for now, the only format is json
 * **TimeStampFileName** - Optional flag to define whether to timestamp output file names, defaults to true
