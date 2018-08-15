@@ -21,10 +21,9 @@ Various external libraries, including SuperEasyJSON, RapidJSON, spdlog, librdkaf
 
 ## DOxygen Library Documentation
 
-* [Config](https://usgs.github.io/neic-glass3/config/html/namespaceutil.html)
 * [GlassCore](https://usgs.github.io/neic-glass3/glasscore/html/annotated.html)
-* [Log](https://usgs.github.io/neic-glass3/log/html/namespacelogger.html)
 * [Output](https://usgs.github.io/neic-glass3/output/html/namespaceglass.html)
+* [Input](https://usgs.github.io/neic-glass3/input/html/namespaceglass.html)
 * [Parse](https://usgs.github.io/neic-glass3/parse/html/namespaceparse.html)
 * [Process](https://usgs.github.io/neic-glass3/process/html/namespaceglass.html)
 * [Util](https://usgs.github.io/neic-glass3/util/html/namespaceutil.html)
@@ -66,11 +65,24 @@ GLASS3 supports several input and output formats.  Glass uses the [earthquake-de
 * [Pick Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Pick.md)
 * [Correlation Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Correlation.md)
 * [Station Info Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/StationInfo.md)
+* [Station Info List Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/StationInfoList.md)
+
+### Internal formats:
+* [Event Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/Event.md)
+* [Cancel Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/Cancel.md)
+* [Expire Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/Expire.md)
+* [Hypo Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/Hypo.md)
+* [Site Lookup Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/SiteLookup.md)
+* [Site List Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/SiteList.md)
+* [Request Hypo Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/ReqHypo.md)
+* [Request Site List Format](https://github.com/usgs/neic-glass3/blob/master/doc/internal-formats/ReqSiteList.md)
 
 ### Supported output formats:
 * [Detection Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Detection.md)
 * [Retraction Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/Retract.md)
 * [Station Info Request Format](https://github.com/usgs/earthquake-detection-formats/blob/master/format-docs/StationInfoRequest.md)
+
+
 
 ### Legacy testing formats:
 * globalpick - A space delimited seismic arrival time pick format used at the NEIC.
