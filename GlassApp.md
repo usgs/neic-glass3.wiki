@@ -36,11 +36,11 @@ An example configuration for glass-app is available in the [glass-app params dir
 ### Input
 ```json
 {
-	"Cmd":"GlassInput",
+	"Configuration":"GlassInput",
 	"InputDirectory":"./input",
 	"ErrorDirectory":"./error",
 	"ArchiveDirectory":"./archive",
-	"Formats":["gpick","jsonpick","jsonhypo","jsoncorrelation","dat"],
+	"Format":"gpick"
 	"QueueMaxSize":1000,
 	"ShutdownWhenNoData":true,
 	"ShutdownWait":300,
@@ -51,7 +51,7 @@ An example configuration for glass-app is available in the [glass-app params dir
 * **InputDirectory** - The directory to read input files from
 * **ErrorDirectory** - The optional directory to archive erroneous input files to.
 * **ArchiveDirectory** - The optional directory to archive input files to.
-* **Formats** - The formats to accept. glass-app currently understands the gpick, jsonpick, jsonhypo, and ccdata (dat) formats
+* **Format** - The format to accept. glass-app currently understands the gpick, jsonpick, jsonhypo, and ccdata (dat) formats
 * **QueueMaxSize** - The maximum size of the input queue
 * **ShutdownWhenNoData** - Optional Flag indicating whether to shut down when there is no more input data
 * **ShutdownWait** - The time in seconds to wait before shutting down due to there being no input data
@@ -61,8 +61,9 @@ An example configuration for glass-app is available in the [glass-app params dir
 ### Output
 ```json
 {
-	"Cmd":"GlassOutput",
+	"Configuration":"GlassOutput",
 	"PublicationTimes":[20,180],
+	"PublishOnExpiration":true,
 	"OutputDirectory":"./output",
 	"OutputFormat":"json",
 	"TimeStampFileName":true,
@@ -71,6 +72,7 @@ An example configuration for glass-app is available in the [glass-app params dir
 }
 ```
 * **PublicationTimes** - The time(s), in seconds since the detections was first found, to publish 
+* **PublishOnExpiration** - Flag indicating whether to do a final publication when glass is finished with the event
 * **OutputDirectory** - The directory to write output to
 * **OutputFormat** - The format to write output in for now, the only format is json
 * **TimeStampFileName** - Optional flag to define whether to timestamp output file names, defaults to true
